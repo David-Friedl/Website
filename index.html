@@ -1,338 +1,147 @@
-<!DOCTYPE HTML>
-
-<html>
-	<head>
-		<title>David Friedl</title>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-  <meta name="description" content="David Friedl, Softwareentwickler mit Schwerpunkt auf Datenbankanwendungen und Webentwicklung" />
-  <meta name="author" content="David Friedl" />
-  <meta name="keywords" content="David Friedl, Softwareentwickler, Webentwicklung, Datenbanken, FH Campus 02" />
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="assets/css/main.css" />
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Friedl — Software Developer</title>
+  <meta name="description" content="David Friedl — Software Developer at ROCKETS Investments. Building clean, reliable web apps with Angular, Java & Spring Boot.">
+  <meta name="author" content="David Friedl">
+  <meta name="keywords" content="David Friedl, Software Developer, Angular, Java, Spring Boot, Webentwicklung">
+  <link rel="canonical" href="https://david-friedl.github.io/Website/">
   <!-- Favicons -->
   <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
   <link rel="manifest" href="favicon_io/site.webmanifest">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicon_io/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon_io/android-chrome-512x512.png">
-
   <!-- Open Graph -->
-  <meta property="og:title" content="David Friedl" />
-  <meta property="og:description" content="Softwareentwickler mit Fokus auf Datenbanken und Webentwicklung." />
-  <meta property="og:image" content="https://david-friedl.github.io/Website/images/Profile.jpg" />
-  <meta property="og:url" content="https://david-friedl.github.io/Website/" />
-  <meta property="og:type" content="website" />
+  <meta property="og:title" content="David Friedl — Software Developer">
+  <meta property="og:description" content="Building clean, reliable web apps with Angular, Java & Spring Boot.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://david-friedl.github.io/Website/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="container">
 
-  <!-- Strukturierte Daten: Person -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "David Friedl",
-    "jobTitle": "Softwareentwickler",
-    "url": "https://david-friedl.github.io/Website/",
-    "image": "https://david-friedl.github.io/Website/images/Profile.jpg",
-    "sameAs": [
-      "https://github.com/David-Friedl",
-      "https://www.linkedin.com/in/david-friedl-60b611255"
-    ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "FH CAMPUS 02"
-    }
-  }
-  </script>
+      <!-- Nav -->
+      <nav class="nav">
+        <div class="brand">David Friedl</div>
+        <div class="nav-links">
+          <a href="#work" class="nav-text">Work</a>
+          <a href="#about" class="nav-text">About</a>
+          <a href="#skills" class="nav-text">Skills</a>
+          <a href="https://www.linkedin.com/in/david-friedl" class="nav-cta">Get in touch</a>
+        </div>
+      </nav>
 
+      <!-- Hero -->
+      <header class="hero">
+        <div class="hero-text">
+          <div class="eyebrow">Software Developer · <a href="https://rockets.investments/" style="color:inherit">ROCKETS Investments</a></div>
+          <h1 class="hero-title">Hi, I'm David. I build clean, <span class="accent-italic">reliable web apps.</span></h1>
+          <p class="hero-lead">Passionate developer currently shaping the product at ROCKETS Investments. Angular on the front, Java &amp; Spring Boot on the back.</p>
+          <div class="hero-actions">
+            <a href="https://github.com/David-Friedl" class="btn btn-primary">View GitHub</a>
+            <a href="https://www.linkedin.com/in/david-friedl" class="btn btn-ghost">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="friedl.webp" alt="David Friedl" width="280" height="340">
+        </div>
+      </header>
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+      <!-- About -->
+      <section id="about" class="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-body">
+          <p>I'm a software developer at <a class="accent" href="https://rockets.investments/">ROCKETS Investments</a>, where I help build and maintain the products our team relies on every day. I work across the stack: Angular and TypeScript on the front end, Java and Spring Boot on the back. I care most about writing code that stays clean and dependable as it grows.</p>
+          <p>Outside of the day job I keep building: side projects, client sites, and small experiments that let me try new tools. I enjoy turning a rough idea into something solid and shipped.</p>
+        </div>
+      </section>
 
+      <!-- Selected work -->
+      <section id="work" class="section-head">
+        <h2 class="section-title section-title--inline">Selected work</h2>
+        <a href="https://github.com/David-Friedl" class="all-repos">All repos →</a>
+      </section>
 
+      <a href="https://github.com/David-Friedl/Angular_Springboot_app" class="proj-row">
+        <div class="proj-num">01</div>
+        <div class="proj-main">
+          <div class="proj-name">Angular · Spring Boot App</div>
+          <div class="proj-desc">Full-stack web app pairing an Angular frontend with a Java Spring Boot REST backend.</div>
+        </div>
+        <div class="proj-tech">Angular · TypeScript · Java · Spring Boot</div>
+        <div class="proj-view">View code →</div>
+      </a>
 
-		
+      <a href="https://github.com/David-Friedl/Angular_Project" class="proj-row">
+        <div class="proj-num">02</div>
+        <div class="proj-main">
+          <div class="proj-name">Angular SPA</div>
+          <div class="proj-desc">Single-page application built with Angular and TypeScript, focused on clean component architecture.</div>
+        </div>
+        <div class="proj-tech">Angular · TypeScript · RxJS</div>
+        <div class="proj-view">View code →</div>
+      </a>
 
-	</head>
-	<body class="is-preload">
+      <a href="https://github.com/David-Friedl/Website_Overpowergym" class="proj-row">
+        <div class="proj-num">03</div>
+        <div class="proj-main">
+          <div class="proj-name">Overpower Gym</div>
+          <div class="proj-desc">Marketing site for a gym brand, shipped in both a light and a black design variant.</div>
+        </div>
+        <div class="proj-tech">JavaScript · HTML · Sass</div>
+        <div class="proj-view">View code →</div>
+      </a>
 
-		<!-- Header -->
-			<div id="header">
+      <a href="https://github.com/David-Friedl/Website" class="proj-row">
+        <div class="proj-num">04</div>
+        <div class="proj-main">
+          <div class="proj-name">Personal Website</div>
+          <div class="proj-desc">My hand-built portfolio and playground, crafted from scratch with semantic HTML &amp; CSS.</div>
+        </div>
+        <div class="proj-tech">HTML · CSS</div>
+        <div class="proj-view">View code →</div>
+      </a>
 
-				<div class="top">
+      <!-- Toolbox -->
+      <section id="skills" class="toolbox">
+        <h2 class="section-title">Toolbox</h2>
+        <div class="skill-list">
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="" class="skill-icon">Angular</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="" class="skill-icon">TypeScript</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" class="skill-icon">JavaScript</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" class="skill-icon">Java</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="" class="skill-icon">Spring Boot</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" class="skill-icon">HTML5</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="" class="skill-icon">CSS3 / Sass</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="" class="skill-icon">Oracle SQL</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="" class="skill-icon">PL/SQL</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="" class="skill-icon">Oracle APEX</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="" class="skill-icon">MariaDB</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" class="skill-icon">Git</span>
+          <span class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="" class="skill-icon">Postman</span>
+        </div>
+      </section>
 
-					<!-- Logo -->
-						<div id="logo">
-							<span class="image avatar48"><img src="images/logo.jpg" alt="" /></span>
-							<h1 id="title">David Friedl</h1>
-							<p>Softwaredeveloper</p>
-						</div>
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-tagline">Let's build something.</div>
+        <div class="footer-links">
+          <a href="https://github.com/David-Friedl">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/david-friedl">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>LinkedIn</a>
+        </div>
+      </footer>
 
-					<!-- Nav -->
-						<nav id="nav">
-							<ul>
-								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
-								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
-							</ul>
-						</nav>
-
-				</div>
-
-				<div class="bottom">
-
-					<!-- Social Icons -->
-						<ul class="icons">
-							<li><a href="https://github.com/David-Friedl" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							<li><a href="mailto:friedl.david@hak-graz.at" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-							<li>
-								<a href="https://www.linkedin.com/in/david-friedl-60b611255" class="icon brands fa-linkedin" target="_blank">
-									<span class="label">LinkedIn</span>
-								</a>
-							</li>
-						</ul>
-
-				</div>
-
-			</div>
-
-		<!-- Main -->
-			<div id="main">
-
-				<!-- Intro -->
-					<section id="top" class="one dark cover">
-						<div class="container">
-							<div class="intro-content">
-								<!-- Profilbild -->
-								<img src="images/Profile.jpg" alt="David Friedl" class="profile-pic" />
-
-							<header>
-
-								<h2 class="alt">Hi! I'm <strong>David Friedl</strong>, a dedicated software developer with a strong interest in database applications and web development.</h2>
-								<p>Currently, I'm pursuing a degree in Business Informatics at FH Campus 02 while working at Land Steiermark, where I develop database applications using Oracle APEX and PL/SQL.</p>
-								<p>For more details about my technical skills and experience, feel free to check out my <a href="https://www.linkedin.com/in/david-friedl-60b611255" target="_blank">LinkedIn profile</a>
-								</p>
-
-							</header>
-						</div>
-							<footer>
-								<ul>
-									<strong>Name:</strong> David Friedl <br>
-									<strong>Email:</strong> <a href="mailto:friedl.david@hak-graz.at">friedl.david@hak-graz.at</a>
-									<br>
-									<strong>Skills:</strong> HTML, CSS, Java, PL/SQL, SQL, Oracle APEX, Angular
-									
-								</ul>
-							</footer>
-							
-						
-							
-
-				<swiper-container class="mySwiper"
-				pagination="true"
-				effect="coverflow"
-				grab-cursor="true"
-				centered-slides="true"
-				slides-per-view="auto"
-				coverflow-effect-rotate="50"
-				coverflow-effect-stretch="0"
-				coverflow-effect-depth="100"
-				coverflow-effect-modifier="1"
-				coverflow-effect-slide-shadows="true"
-				autoplay-delay="3000"
-				loop="true">
-
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/html.png" alt="HTML" />
-					<p>HTML</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/css-3.png" alt="CSS" />
-					<p>CSS</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/java.png" alt="Java" />
-					<p>JAVA</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/icons8-oracle-pl-sql-400.png" alt="PL/SQL" />
-					<p>PL/SQL</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/sql-server.png" alt="SQL" />
-					<p>SQL</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/icons8-oracle-application-express-400.png" alt="Oracle APEX" />
-					<p>ORACLE APEX</p>
-					</div>
-				</swiper-slide>
-				<swiper-slide>
-					<div class="slide-content">
-					<img src="images/Icons/angular_icon.png" alt="Angular" />
-					<p>ANGULAR</p>
-					</div>
-				</swiper-slide>
-				</swiper-container>
-
-
-
-
-
-					
-							
-						</div>
-					</section>
-
-				<!-- Portfolio -->
-					<section id="portfolio" class="two">
-						<div class="container">
-
-							<header>
-								<h2>Portfolio</h2>
-							</header>
-
-
-							<div class="row">
-								<div class="col-4 col-12-mobile">
-									<article class="item">
-										<a href="https://github.com/David-Friedl/Angular_Project" target="_blank" class="image fit card-link">
-											<img src="images/bookstore.png" alt="Bookstore Projekt" />
-											<header>
-												<h3>Bookstore</h3>
-												<p>Ein mit Angular erstelltes Bookstore-Projekt. Es ermöglicht das Durchsuchen von Büchern und das Anzeigen von Details.</p>
-											</header>
-										</a>
-									</article>
-								</div>
-							</div>
-
-						</div>
-					</section>
-
-
-				<!-- Contact -->
-					<section id="contact" class="four">
-						<div class="container">
-
-							<header>
-								<h2>Contact</h2>
-							</header>
-							        <!-- New Introductory Text -->
-									<p>I'm happy to get in contact with you for more information!</p>
-
-									<!-- Email Contact -->
-									<div>
-										<p><strong>Email:</strong> <a href="mailto:friedl.david@hak-graz.at">friedl.david@hak-graz.at</a></p>
-									</div>
-							
-									<!-- Social Icons -->
-									<div>
-										<h3>Follow</h3>
-										<ul class="icons">
-											<li><a href="https://github.com/David-Friedl" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-											<li><a href="https://www.linkedin.com/in/david-friedl-60b611255" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-										</ul>
-									</div>
-
-	
-
-						</div>
-					</section>
-
-			</div>
-
-		<!-- Footer -->
-			<div id="footer">
-				
-
-
-				<!-- Copyright -->
-					<ul class="copyright">
-						<li>&copy; David Friedl All rights reserved.</li>
-					</ul>
-					<div class="icon-credits">
-					<small>
-										Icons used from:<br>
-					<a href="https://icons8.com/icon/8ljTDYUEydbJ/oracle-pl-sql" target="_blank" rel="noopener noreferrer">
-					Oracle PL SQL
-					</a> and 
-					<a href="https://icons8.com/icon/cVduSEkUC8AV/oracle-application-express" target="_blank" rel="noopener noreferrer">
-					Oracle Application Express
-					and 
-					<a href="https://icons8.com/icons/set/angular" target="_blank" rel="noopener noreferrer">
-					Angular
-					</a> icons by 
-					<a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a><br>
-
-					<a href="https://www.flaticon.com/free-icons/sql" target="_blank" title="sql icons" rel="noopener noreferrer">
-					SQL icons
-					</a> by 
-					<a href="https://www.flaticon.com/authors/juicy-fish" target="_blank" rel="noopener noreferrer">juicy_fish</a><br>
-
-					Java & HTML icons by 
-					<a href="https://www.flaticon.com/authors/freepik" target="_blank" rel="noopener noreferrer">Freepik</a><br>
-
-					CSS icons by 
-					<a href="https://www.flaticon.com/authors/pixel-perfect" target="_blank" rel="noopener noreferrer">Pixel perfect</a> – all via 
-					<a href="https://www.flaticon.com" target="_blank" rel="noopener noreferrer">Flaticon</a>  
-
-					</small>
-					</div>
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-
-				<!-- Swiper CDN -->
-
-				<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-				<script>
-				var swiper = new Swiper(".mySwiper", {
-					effect: "coverflow",
-					grabCursor: true,
-					centeredSlides: true,
-					slidesPerView: "auto",
-					loop: true,
-					coverflowEffect: {
-					rotate: 50,
-					stretch: 0,
-					depth: 100,
-					modifier: 1,
-					slideShadows: true,
-					},
-					autoplay: {
-					delay: 3000,
-					disableOnInteraction: false,
-					},
-					pagination: {
-					el: ".swiper-pagination",
-					clickable: true,
-					},
-				});
-				</script>
-
-
-	</body>
+    </div>
+  </div>
+</body>
 </html>
