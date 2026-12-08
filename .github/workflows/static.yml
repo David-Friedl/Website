@@ -1,5 +1,6 @@
-# Simple workflow for deploying static content to GitHub Pages
-name: Deploy static content to Pages
+# Die Seite liegt jetzt auf https://david-friedl.com (Cloudflare).
+# GitHub Pages liefert nur noch eine Weiterleitung dorthin aus.
+name: Deploy redirect to Pages
 
 on:
   # Runs on pushes targeting the default branch
@@ -29,15 +30,36 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Build redirect page
+        run: |
+          mkdir _site
+          cat > _site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <title>David Friedl — moved to david-friedl.com</title>
+            <link rel="canonical" href="https://david-friedl.com/">
+            <meta http-equiv="refresh" content="0; url=https://david-friedl.com/">
+            <script>
+              // /Website/<pfad>?<query>#<hash> -> https://david-friedl.com/<pfad>?<query>#<hash>
+              var path = location.pathname.replace(/^\/Website/, "") || "/";
+              location.replace("https://david-friedl.com" + path + location.search + location.hash);
+            </script>
+          </head>
+          <body>
+            <p>This site has moved to <a href="https://david-friedl.com/">david-friedl.com</a>.</p>
+          </body>
+          </html>
+          EOF
+          # 404.html leitet auch alte Unterseiten (z. B. /Website/sitemap.xml) weiter
+          cp _site/index.html _site/404.html
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
